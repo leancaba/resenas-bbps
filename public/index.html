@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reseñas · Bahía Blanca Plaza Shopping</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/recursos/estilos.css">
+</head>
+<body>
+<main>
+  <img class="logo" src="/recursos/logo.png" width="349" height="30" alt="Bahía Blanca Plaza Shopping">
+
+  <div class="acciones">
+    <section class="descargas" aria-labelledby="t-descargas">
+      <h2 id="t-descargas">DESCARGAR TABLA .XLS</h2>
+      <button class="pastilla" data-dias="30" disabled>ULTIMOS 30 DIAS</button>
+      <button class="pastilla" data-dias="90" disabled>ULTIMOS 90 DIAS</button>
+      <button class="pastilla" data-dias="" disabled>TODO</button>
+    </section>
+    <button class="actualizar" id="actualizar" disabled></button>
+  </div>
+  <div class="acciones periodo">
+    <form class="descargas" id="periodo" aria-labelledby="t-periodo">
+      <h2 id="t-periodo">ELEGIR PERIODO</h2>
+      <label>DESDE <input type="date" id="desde"></label>
+      <label>HASTA <input type="date" id="hasta"></label>
+      <button class="pastilla" id="bajar-periodo" disabled>DESCARGAR</button>
+    </form>
+  </div>
+  <p class="aviso" id="aviso" role="status"></p>
+
+  <div class="panel">
+    <table>
+      <colgroup><col class="c-fecha"><col class="c-usuario"><col><col class="c-estrellas"></colgroup>
+      <thead><tr>
+        <th scope="col" id="th-fecha"><button class="orden" id="orden">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="11.3" stroke-width=".8"/>
+            <g id="sube"><path d="M9 17.5V9"/><path d="M6.8 9.6 9 6l2.2 3.6z" fill="currentColor" stroke="none"/></g>
+            <g id="baja"><path d="M15 6.500V15"/><path d="M12.800 14.400 15 18l2.200-3.600z" fill="currentColor" stroke="none"/></g>
+          </svg>FECHA</button></th>
+        <th scope="col">USUARIO</th><th scope="col">RESEÑA</th><th scope="col">ESTRELLAS</th>
+      </tr></thead>
+      <tbody id="filas"></tbody>
+    </table>
+    <p class="vacio" id="vacio">Cargando reseñas…</p>
+    <div id="fin"></div>
+  </div>
+</main>
+<script src="/recursos/tabla.js"></script>
+</body>
+</html>

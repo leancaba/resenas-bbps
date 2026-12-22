@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administrador · Reseñas BBPS</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/recursos/estilos.css">
+</head>
+<body>
+<main class="admin">
+  <a href="/" title="Ver reseñas"><img class="logo" src="/recursos/logo.png" width="349" height="30" alt="Bahía Blanca Plaza Shopping"></a>
+  <h1>ADMINISTRADOR</h1>
+  <form id="form">
+    <div class="campo">
+      <label for="link">PERFIL A MONITOREAR</label>
+      <input id="link" autocomplete="off" spellcheck="false" required>
+    </div>
+    <div class="pie">
+      <p class="aviso" id="aviso" role="status">Cargando perfil…</p>
+      <button class="actualizar" id="guardar" disabled>GUARDAR</button>
+    </div>
+  </form>
+</main>
+<script src="/recursos/admin.js"></script>
+</body>
+</html>
